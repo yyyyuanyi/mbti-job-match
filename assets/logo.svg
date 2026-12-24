@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="职锚">
+  <defs>
+    <linearGradient id="zmBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4aa3f0"/>
+      <stop offset="1" stop-color="#1d70c9"/>
+    </linearGradient>
+    <linearGradient id="zmGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd15c"/>
+      <stop offset="1" stop-color="#e39a1a"/>
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="62" fill="url(#zmBg)"/>
+  <!-- 猫剪影：耳朵 + 头 -->
+  <path d="M49 44 L44.5 25 Q44 21 47.6 23 L61 32 Z" fill="#153a66"/>
+  <path d="M79 44 L83.5 25 Q84 21 80.4 23 L67 32 Z" fill="#153a66"/>
+  <circle cx="64" cy="48" r="19" fill="#153a66"/>
+  <!-- 猫身体与尾巴 -->
+  <path d="M66 64 C84 62 96 72 97 86 C98 101 84 111 66 111 C46 111 34 101 35 86 C36 74 48 66 66 64 Z" fill="#153a66"/>
+  <path d="M40 80 C25 84 21 99 31 108 C39 114 51 113 57 107 C45 106 37 98 39 88 Z" fill="#153a66"/>
+  <!-- 金色船锚 -->
+  <circle cx="64" cy="37" r="12" fill="none" stroke="url(#zmGold)" stroke-width="7"/>
+  <rect x="59.5" y="46" width="9" height="56" rx="4.5" fill="url(#zmGold)"/>
+  <rect x="42" y="55" width="44" height="8" rx="4" fill="url(#zmGold)"/>
+  <path d="M31 76 C31 96 45 109 64 109 C83 109 97 96 97 76" fill="none" stroke="url(#zmGold)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M24 70 L20 88 L38 84 Z" fill="url(#zmGold)"/>
+  <path d="M104 70 L108 88 L90 84 Z" fill="url(#zmGold)"/>
+</svg>

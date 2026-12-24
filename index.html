@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>职锚 · 锚定赛道，精准出发｜MBTI 职业测评</title>
+  <meta name="description" content="职锚 —— 锚定赛道，精准出发。20 道职场场景题读懂你的 MBTI 性格底色，从 972 个真实岗位中匹配最适合你的职业方向。" />
+  <meta name="theme-color" content="#1d70c9" />
+  <link rel="icon" type="image/jpeg" href="./assets/brand-logo.jpg" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- 手势提示：固定在屏幕右上角，切换页面 / 滚动都不移动 -->
+  <div class="gesture-hint" id="gesture-hint" hidden>
+    <div class="gesture-hint-pages" id="gesture-hint-pages">
+      <span class="gesture-hint-page is-active">拇指食指捏合=抓住鼠标　移动手=移动箭头　松开=点击</span>
+      <span class="gesture-hint-page">只伸食指=页面滚动　食指朝上=向上滚　朝下=向下滚</span>
+      <span class="gesture-hint-page">收手后手掌正对屏幕张开=总览　悬停两秒=选中　握拳进入</span>
+    </div>
+    <span class="gesture-hint-status" id="gesture-hint-status" hidden></span>
+  </div>
+
+    <!-- ============ 页面 0：品牌首页 ============ -->
+    <section class="page active landing" id="page-landing">
+      <div class="landing-deco" aria-hidden="true">
+        <span class="ld-ring ld-ring-1"></span>
+        <span class="ld-ring ld-ring-2"></span>
+        <span class="ld-ring ld-ring-3"></span>
+        <span class="ld-dot ld-dot-1"></span>
+        <span class="ld-dot ld-dot-2"></span>
+        <span class="ld-dot ld-dot-3"></span>
+        <span class="ld-anchor ld-anchor-1">⚓</span>
+        <span class="ld-anchor ld-anchor-2">⚓</span>
+      </div>
+
+      <div class="landing-inner">
+        <header class="landing-top">
+          <div class="brand">
+            <img class="brand-logo" src="./assets/brand-logo.jpg" alt="职锚 logo" width="44" height="44" />
+            <div class="brand-text">
+              <span class="brand-name">职锚</span>
+              <span class="brand-en">ZHI MAO · CAREER ANCHOR</span>
+            </div>
+          </div>
+          <span class="landing-tag">大学生职业定位工具</span>
+        </header>
+
+        <div class="landing-hero">
+          <div class="landing-copy">
+            <span class="landing-kicker"><i></i>MBTI 职业测评 · 岗位匹配</span>
+            <h1 class="landing-slogan">锚定赛道，<br /><span>精准出发</span></h1>
+            <p class="landing-sub">20 道职场场景题，读懂你的性格底色；从 972 个真实岗位里，找到与你最匹配的那条路。不迷茫，不盲从，先锚定，再出发。</p>
+            <div class="landing-cta-row">
+              <button type="button" class="landing-cta" id="btn-landing-start">
+                <span>开始测评</span>
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+              <span class="landing-meta">约 3 分钟 · 免费 · 无需注册</span>
+            </div>
+          </div>
+
+          <div class="landing-visual" aria-hidden="true">
+            <div class="landing-emblem">
+              <span class="emblem-halo"></span>
+              <img src="./assets/brand-logo.jpg" alt="" width="240" height="240" />
+            </div>
+            <div class="landing-float lf-1"><b>16</b><span>型人格画像</span></div>
+            <div class="landing-float lf-2"><b>972</b><span>真实岗位数据</span></div>
+            <div class="landing-float lf-3"><b>8</b><span>大行业趋势</span></div>
+          </div>
+        </div>
+
+        <ul class="landing-steps">
+          <li>
+            <span class="step-num">01</span>
+            <div>
+              <strong>填写基本情况</strong>
+              <p>学历、专业、特长与证书，越真实越准</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">02</span>
+            <div>
+              <strong>完成 20 道场景题</strong>
+              <p>还原真实职场反应，测出你的 MBTI 类型</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">03</span>
+            <div>
+              <strong>领取岗位适配报告</strong>
+              <p>推荐岗位 + 行业趋势 + 专属职业助手</p>
+            </div>
+          </li>
+        </ul>
+
+        <footer class="landing-foot">
+          <span>MBTI 16 型人格</span><i></i>
+          <span>972 个岗位数据库</span><i></i>
+          <span>政策与行业趋势参考</span><i></i>
+          <span>职业助手随时聊</span>
+        </footer>
+      </div>
+    </section>
+
+  <main class="app">
+
+    <!-- ============ 页面 1：填表页 ============ -->
+    <section class="page" id="page-form">
+      <button type="button" class="back-link" id="btn-back-landing">← 返回首页</button>
+      <h1 class="page-title">职场性格测评</h1>
+
+      <div class="card">
+        <div class="field">
+          <label class="field-label" for="education">学历 <span class="required">*</span></label>
+          <select id="education" class="input">
+            <option value="">请选择</option>
+            <option value="在校实习">在校实习（找实习岗）</option>
+            <option value="初中及以下">初中及以下</option>
+            <option value="高中">高中</option>
+            <option value="中专">中专</option>
+            <option value="职高">职高</option>
+            <option value="大专">大专</option>
+            <option value="本科">本科</option>
+            <option value="硕士">硕士</option>
+            <option value="博士">博士</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label class="field-label" for="city-tier">所在城市 <span class="required">*</span></label>
+          <select id="city-tier" class="input">
+            <option value="一线城市">一线城市（北京 / 上海 / 广州 / 深圳）</option>
+            <option value="新一线城市">新一线城市（成都 / 杭州 / 重庆 / 武汉等）</option>
+            <option value="二线城市" selected>二线城市</option>
+            <option value="三线城市">三线城市</option>
+            <option value="四五线城市">四五线城市</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label class="field-label" for="gender">性别 <span class="required">*</span></label>
+          <select id="gender" class="input">
+            <option value="">请选择</option>
+            <option value="男">男</option>
+            <option value="女">女</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <span class="field-label">是否有意向专业 <span class="required">*</span></span>
+          <div class="radio-group">
+            <label class="radio"><input type="radio" name="has-major" value="yes" /> 有</label>
+            <label class="radio"><input type="radio" name="has-major" value="no" /> 无</label>
+          </div>
+          <div class="field" id="major-wrapper" style="display:none;">
+            <label class="field-label" for="major">意向专业</label>
+            <div class="autocomplete">
+              <input
+                type="text"
+                id="major"
+                class="input"
+                placeholder="输入专业名称，如：临床医学 / 计算机科学与技术"
+                autocomplete="off"
+                role="combobox"
+                aria-autocomplete="list"
+                aria-expanded="false"
+                aria-controls="major-suggest"
+              />
+              <div class="suggest-panel" id="major-suggest" role="listbox" hidden></div>
+            </div>
+            <p class="hint">提示：输入后从下拉列表中选择完整专业名称，匹配会更精准。</p>
+          </div>
+        </div>
+
+        <div class="field">
+          <div class="field-label-row">
+            <label class="field-label" for="certificates">证书 / 获奖</label>
+            <button type="button" class="label-action" id="btn-cert-suggest">常见证书推荐</button>
+          </div>
+          <div class="autocomplete">
+            <textarea id="certificates" class="input textarea" rows="3" placeholder="选填，可点开推荐选择，也可以直接输入自己的证书或奖项"></textarea>
+            <div class="suggest-panel cert-panel" id="cert-suggest" hidden></div>
+          </div>
+          <p class="hint">提示：推荐会根据你填写的意向专业变化；多个证书用「、」分隔，也可自己补充。</p>
+        </div>
+
+        <div class="field">
+          <div class="field-label-row">
+            <label class="field-label" for="strengths">个人特长 <span class="required">*</span></label>
+            <button type="button" class="label-action" id="btn-strength-suggest">常见特长</button>
+          </div>
+          <div class="autocomplete">
+            <textarea id="strengths" class="input textarea" rows="3" placeholder="必填，可点开推荐选择，也可自己填写"></textarea>
+            <div class="suggest-panel cert-panel" id="strength-suggest" hidden></div>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="field-label" for="experience">工作经验（实习）</label>
+          <textarea id="experience" class="input textarea" rows="3" placeholder="选填，如：曾在某公司实习 3 个月，负责……；部分岗位对工作经验有要求"></textarea>
+          <p class="hint">提示：部分岗位对工作经验或实习经历有要求，有相关经历请尽量填写。</p>
+        </div>
+
+        <div class="field">
+          <div class="field-label-row">
+            <label class="field-label" for="health">身体情况</label>
+            <button type="button" class="label-action" id="btn-health-suggest">常见情况</button>
+          </div>
+          <div class="autocomplete">
+            <textarea id="health" class="input textarea" rows="3" placeholder="选填，可点开推荐选择，也可自己补充说明"></textarea>
+            <div class="suggest-panel cert-panel" id="health-suggest" hidden></div>
+          </div>
+        </div>
+
+        <p class="privacy">隐私提示：我们承诺保护你的个人信息，以上内容仅用于本次测评与报告生成，不会对外公开或用于其他用途。</p>
+
+        <button type="button" class="btn btn-primary btn-block" id="btn-next">下一步</button>
+      </div>
+    </section>
+
+    <!-- ============ 页面 2：问卷页 ============ -->
+    <section class="page" id="page-quiz">
+      <h1 class="page-title">职场场景问卷</h1>
+      <div id="questions-container"></div>
+      <div class="sticky-actions">
+        <button type="button" class="btn btn-primary btn-block" id="btn-submit">提交</button>
+      </div>
+      <div class="quiz-toast" id="quiz-toast" role="status" aria-live="polite"></div>
+    </section>
+
+    <!-- ============ 页面 2.5：岗位检索动画 ============ -->
+    <section class="page" id="page-search">
+      <h1 class="page-title">正在检索岗位…</h1>
+
+      <div class="search-stage" id="search-stage">
+        <img class="china-map-img" src="./assets/china-map.jpg" alt="中国地图" />
+
+        <div class="radar-rings"></div>
+        <div class="radar-sweep"></div>
+        <div class="city-markers" id="city-markers"></div>
+
+        <div class="search-plane" id="search-plane">
+          <img class="plane-img" src="./assets/plane.png" alt="卡通螺旋桨飞机" />
+        </div>
+      </div>
+
+      <p class="search-status" id="search-status">正在扫描岗位分布…</p>
+    </section>
+
+    <!-- ============ 页面 3：模式选择页 ============ -->
+    <section class="page" id="page-mode">
+      <h1 class="page-title">选择报告浏览模式</h1>
+
+      <!-- 人格角色：根据测评结果动态显示 -->
+      <div class="persona-stage" id="persona-stage" hidden>
+        <div class="persona-bubble" id="persona-bubble"></div>
+        <div class="persona-figure">
+          <img class="persona-img" id="persona-img" alt="" />
+          <svg class="persona-eyes" id="persona-eyes" aria-hidden="true"></svg>
+        </div>
+        <p class="persona-caption" id="persona-caption"></p>
+      </div>
+
+      <div class="mode-grid">
+        <button type="button" class="btn btn-mode" id="btn-explore">
+          <span class="mode-name">分步探索模式</span>
+          <span class="mode-desc">逐段展开，慢慢了解每一项结果</span>
+        </button>
+        <button type="button" class="btn btn-mode" id="btn-direct">
+          <span class="mode-name">一键直达模式</span>
+          <span class="mode-desc">一次性查看完整报告</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ============ 页面 4：报告页 ============ -->
+    <section class="page" id="page-report">
+      <h1 class="page-title">你的测评报告</h1>
+      <div id="report-content" class="card"></div>
+      <button type="button" class="btn btn-primary btn-block" id="btn-word">生成 Word 文档</button>
+      <button type="button" class="btn btn-ghost btn-block" id="btn-help">寻求帮助</button>
+      <button type="button" class="btn btn-ghost btn-block" id="btn-restart">重新测评</button>
+    </section>
+
+  </main>
+
+  <!-- 到达报告页时的庆祝文字：限制在测评内容框内放大 -->
+  <div class="celebration-overlay" id="celebration-overlay" aria-hidden="true">
+    <div class="celebration-frame">
+      <span class="celebration-text">Celebration!</span>
+    </div>
+  </div>
+
+  <script src="./js/mbti.js"></script>
+  <script src="./js/majors.js"></script>
+  <script src="./js/certs.js"></script>
+  <script src="./js/personas.js"></script>
+  <script src="./js/docx.js"></script>
+  <script src="./js/jobs.js"></script>
+  <script src="./js/trends.js"></script>
+  <script src="./js/filter.js"></script>
+  <script src="./js/match.js"></script>
+  <script src="./js/report.js"></script>
+  <script src="./js/main.js"></script>
+  <script src="./js/gesture.js"></script>
+</body>
+</html>
